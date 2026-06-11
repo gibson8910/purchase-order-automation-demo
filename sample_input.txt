@@ -1,0 +1,12 @@
+# Sample purchase order input
+# Format: SKU_CODE (QTY) or SKU_CODE QTY
+# Lines starting with # are ignored
+
+SHAMPOO-001 (12)
+CONDI-002 (8)
+WIPES-003 (24)
+TREAT-004 (5)
+SHAMPOO-001 (6)
+SPRAY-005 (50)
+OIL-006 (3)
+BRUSH-007 (10)
